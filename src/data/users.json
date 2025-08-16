@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "email": "alice@test.com",
+    "address": "123 Maple St, Springfield, IL",
+    "phone": "555-1234"
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "email": "bob@test.com",
+    "address": "456 Oak St, Springfield, IL",
+    "phone": "555-5678"
+  },
+  {
+    "id": 3,
+    "name": "Charlie Brown",
+    "email": "charlie@test.com",
+    "address": "123 Main St, Omaha, NE",
+    "phone": "555-8765"
+  },
+  {
+    "id": 4,
+    "name": "Kamran",
+    "email": "kamran@example.com",
+    "address": "Mumbai",
+    "phone": "76897768789"
+  },
+  {
+    "id": 5,
+    "name": "Dummy User",
+    "email": "dummyuser@example.com",
+    "address": "123 Main St, Mumbai, India",
+    "phone": "+91 98765 43210"
+  },
+  {
+    "id": 6,
+    "name": "Priya SHarma",
+    "email": "priya@example.com",
+    "address": "123 Main St, Mumbai, India",
+    "phone": "+91 98765 43210"
+  },
+  {
+    "id": 7,
+    "name": "Ranjan",
+    "email": "ranjan@gmail.com",
+    "address": "KOlkata Dhramtall",
+    "phone": "978687326874"
+  },
+  {
+    "id": 8,
+    "name": "Jessica Ramirez",
+    "email": "jessica.ramirez82@gmail.com",
+    "address": "1842 Willow Creek Dr, Austin, TX 78758",
+    "phone": "(512) 555-3472"
+  },
+  {
+    "id": 9,
+    "name": "Jessica Ramirez",
+    "email": "jessica.ramirez82@gmail.com",
+    "address": "1842 Maplewood Drive, Austin, TX 78745",
+    "phone": "(512) 555-3478"
+  },
+  {
+    "id": 10,
+    "name": "Jessica Ramirez",
+    "email": "jessica.ramirez82@gmail.com",
+    "address": "1842 Willowbrook Lane, Austin, TX 78758",
+    "phone": "(512) 555-3472"
+  },
+  {
+    "id": 11,
+    "name": "Jessica Ramirez",
+    "email": "jessica.ramirez82@gmail.com",
+    "address": "1842 Willowbrook Lane, Austin, TX 78758",
+    "phone": "(512) 555-3472"
+  },
+  {
+    "id": 12,
+    "name": "Sufi",
+    "email": "sufi@example.com",
+    "address": "kolata ",
+    "phone": "897389539"
+  }
+]
